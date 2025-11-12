@@ -1,0 +1,2 @@
+# HTML : eu estou usando H1, H5 e link que liga o HTML com o CSS. Eu usei essas tags pois cada uma dela tem uma função, e eu quero meu site bem estilizado e organizado.
+# CSS : eu estou usando BACKGROUND COLOR para da a cor no fundo do site, e COLOR para da uma cor nas fontes. Eu usei essas tags porque eu quero meu site com cores que não afeta a pessoa que for ler ele.

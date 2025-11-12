@@ -1,0 +1,5 @@
+# Advocacia criminalista, a adocacia criminalista é uma profissão ótima, principalmente quando o assunto é defender alguem. E advocacia criminalista é o ramo
+ do direito que defende pessoas acusadas de cometer crimes. O advogado criminalista atua tanto na defesa quanto, às vezes, na acusação (quando trabalha para o Estado, como promotor).
+ Oque um advogado criminalista faz? A rotina de trabalho do advogado criminalista é composta principalmente pela reunião de provas e contraprovas e da preparação de argumentos a favor de seu cliente, a fim de construir uma defesa justa e baseada na lei.
+ Por esta razão, a advocacia não é simplesmente uma profissão, mas, um munus publicum, ou seja, um encargo público, já que, embora não seja agente estatal, compõe um dos elementos da administração democrática do Poder Judiciário.
+Com o advento da Lei Federal n. 12 830, de 20 de junho de 2013, que atribuiu aos delegados de polícia nova forma de tratamento, o pronome de tratamento, inclusive utilizado por ministros do Supremo Tribunal Federal em sustentações orais aos advogados oradores.

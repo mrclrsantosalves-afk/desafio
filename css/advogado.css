@@ -1,0 +1,19 @@
+body{
+    background-color: rgba(14, 3, 3, 0.312);
+    color: rgb(237, 237, 237);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 50px;
+    width: 768px;
+    margin: 0 auto;
+}
+#contato{
+    padding: 20px;
+    border-radius: 55px;
+    box-shadow: 50px 50px 50px rgb(0, 85, 255);
+    width: 400px;
+}
+fieldset{
+    border: rgb(0, 67, 105) 2px solid;
+    margin-bottom: 30px;
+    padding: 10px;
+}
